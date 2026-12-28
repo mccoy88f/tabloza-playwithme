@@ -60,7 +60,7 @@ python eval/run.py --pop909 path/to/POP909-Dataset/POP909   # dataset to be down
 © 2026 Antonello Migliorelli, [PolyForm Noncommercial 1.0.0](LICENSE): free to use, modify and share for
 noncommercial purposes, keeping the author's notice. [Tabloza.live](https://www.tabloza.live/en/) is authorised to use it commercially.
 For everyone else, **commercial use needs permission**: ask by opening an
-[issue](https://github.com/mccoy88f/tabloza-playwhitme/issues).
+[issue](https://github.com/mccoy88f/tabloza-playwithme/issues).
 
 `tabloza_playwithme/viterbi.py` comes from note-seq by The Magenta Authors and stays under the
 [Apache License 2.0](LICENSE-APACHE): see [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
