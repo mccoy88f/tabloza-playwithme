@@ -3,6 +3,15 @@
 Reads a MIDI file and tells you which chords to play along with it. Made for karaoke songs: full band, a melody
 track, riffs and arpeggios where the chord is never played in one block.
 
+## Used by Tabloza
+
+This library is officially used, with the author's authorisation, by **[Tabloza.live](https://www.tabloza.live/en/)**, the platform for live
+entertainment: karaoke, quizzes, bingo and party games run by a host, with guests playing from their phones. In
+Tabloza Sing, the karaoke game, it powers PlayWithMe: the chords appear on the lyrics, so a guitarist or keyboard
+player can accompany the singer live.
+
+## Usage
+
 ```bash
 pip install .
 python -m tabloza_playwithme song.mid
@@ -49,7 +58,9 @@ python eval/run.py --pop909 path/to/POP909-Dataset/POP909   # dataset to be down
 ## Licence
 
 © 2026 Antonello Migliorelli, [PolyForm Noncommercial 1.0.0](LICENSE): free to use, modify and share for
-noncommercial purposes, keeping the author's notice. **Commercial use needs permission**: ask by opening an issue.
+noncommercial purposes, keeping the author's notice. [Tabloza.live](https://www.tabloza.live/en/) is authorised to use it commercially.
+For everyone else, **commercial use needs permission**: ask by opening an
+[issue](https://github.com/mccoy88f/tabloza-playwhitme/issues).
 
 `tabloza_playwithme/viterbi.py` comes from note-seq by The Magenta Authors and stays under the
 [Apache License 2.0](LICENSE-APACHE): see [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
