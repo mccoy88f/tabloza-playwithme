@@ -13,7 +13,7 @@ def main():
         if chord.name != last:
             events.append({"t": round(chord.start, 3), "chord": chord.name})
             last = chord.name
-    json.dump({"chords": events}, sys.stdout)
+    print(json.dumps({"chords": events}))
 
 
 if __name__ == "__main__":
